@@ -1,0 +1,115 @@
+@charset "UTF-8";
+
+/* Box Sizing (Adding a little padding: Step 1) */
+html {
+  box-sizing: border-box;
+}
+* {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: Georgia, serif;
+  font-size: 100%;
+  background-color: white;
+  margin: 0; /* Adding margin space: Step 1 */
+}
+
+/* link styles */
+a {
+  text-decoration: none; /* Border tricks: Step 4 */
+  border-bottom: 1px dotted; /* Border tricks: Step 4 */
+  padding-bottom: .1em; /* Border tricks: Step 4 */
+}
+a:link, a:visited { color: #DC6903; }
+a:focus, a:hover, a:active { color: #F9AB33; }
+
+/* header styles */
+header {
+  color: white;
+  background: url(images/croissants_banner.jpg) no-repeat center center;
+  background-size: cover;
+  text-align: center;
+  height: 15em; /* Adding a little padding: Step 2 */
+}
+header h1 {
+  margin-top: 1.5em; /* Adding margin space: Step 3 */
+}
+header p {
+  font-style: italic;
+  font-size: 1.2em;
+  margin-top: -12px; /* Adding margin space: Step 3 (negative margin) */
+}
+
+/* nav styles */
+nav, footer {
+  font-family: verdana, sans-serif;
+  background-color: #783F27;
+}
+nav ul {
+  margin: 0; /* Adding margin space: Step 2 */
+}
+nav ul li a:link, nav ul li a:visited {
+  color: #F9AB33;
+}
+nav ul li a:focus, nav ul li a:hover, nav ul li a:active {
+  color: #fff;
+}
+nav ul li {
+  font-size: .8em;
+  text-transform: uppercase;
+  letter-spacing: .2em;
+}
+
+/* main "products" styles */
+main {
+  font-family: 'Stint Ultra Expanded', cursive;
+  background-color: white;
+  line-height: 1.8em;
+  color: #555;
+  padding: 1em; /* Adding a little padding: Step 3 */
+  border: double 4px #EADDC4; /* Border tricks: Step 1 */
+  border-radius: 25px; /* Border tricks: Step 2 */
+  margin: 2.5%; /* Adding margin space: Step 4 */
+}
+h3 {
+  text-transform: uppercase;
+  letter-spacing: .2em;
+  color: #7A0002;
+  border-top: 1px solid; /* Border tricks: Step 3 */
+  border-left: 3px solid; /* Border tricks: Step 3 */
+  padding-left: 1em; /* Border tricks: Step 3 */
+  margin-top: 2.5em; /* Adding margin space: Step 5 */
+}
+p.more {
+  font-family: verdana, sans-serif;
+  text-transform: uppercase;
+  font-size: .8em;
+}
+
+/* aside "hours" styles */
+aside {
+  background: url(images/scallop.png) repeat-y left top;
+  background-color: #F6F3ED;
+  padding: 1em; /* Adding a little padding: Step 4 */
+  padding-left: 45px; /* Adding a little padding: Step 4 (Override) */
+  border-top-right-radius: 25px; /* Border tricks: Step 2 */
+  /* Adding margin space: Step 6 - top, right, bottom, left */
+  margin: 1em 2.5% 0 10%;
+}
+/* misc styles */
+footer {
+  color: #EADDC4;
+  text-align: center;
+  font-size: .8em;
+  padding: 1em; /* Adding a little padding: Step 5 */
+}
+h2 {
+  font-family: 'Stint Ultra Expanded', cursive;
+}
+.day {
+  color: #783F27;
+  font-family: verdana, sans-serif;
+  font-size: .8em;
+  text-transform: uppercase;
+}
